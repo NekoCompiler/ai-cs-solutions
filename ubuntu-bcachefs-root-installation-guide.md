@@ -1,3 +1,5 @@
+中文 | [English](./ubuntu-bcachefs-root-installation-guide-en.md)
+
 这是一个非常硬核（Hardcore）的需求。由于 Ubuntu 的官方安装程序（Ubiquity 或 Subiquity）目前不支持将根目录直接安装在 `bcachefs` 上，且你需要处理内核模块（DKMS）的问题，**你需要通过命令行手动进行安装（类似 Arch Linux 的安装方式，即 Debootstrap）**。
 
 鉴于截图中的信息提示 `bcachefs` 需要通过 DKMS 安装，且不再包含在内核主线中（在该特定语境下），我们需要确保在 Live 环境和最终系统中都配置好对应的软件源。
